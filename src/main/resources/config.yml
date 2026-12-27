@@ -1,0 +1,6 @@
+# Monitor only: never changes worlds, entities, view distance, or server settings.
+# Sample period in ticks. Values outside 20..1200 are clamped.
+sample-period-ticks: 100
+# Console warnings require three consecutive overloaded samples.
+console-warnings: false
+# The HUD is opt-in per session using /novapulse hud; default off.

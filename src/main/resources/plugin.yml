@@ -1,0 +1,17 @@
+name: NovaServerPulse
+version: 1.0.0
+main: dev.novaserverpulse.NovaServerPulse
+api-version: '1.20'
+description: Read-only performance diagnostics for Paper servers.
+commands:
+  novapulse:
+    description: Inspect server health, recent sample history, or the optional HUD.
+    usage: /novapulse [status|history|worlds|hud]
+    permission: novapulse.view
+permissions:
+  novapulse.view:
+    description: View health diagnostics and toggle personal HUD.
+    default: op
+  novapulse.worlds:
+    description: List loaded chunks for each world.
+    default: op
